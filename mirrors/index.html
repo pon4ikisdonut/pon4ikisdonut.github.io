@@ -2,11 +2,11 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <title>Mirrors — pon4ikisdonut</title>
+    <title>Зеркало — pon4ikisdonut</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Зеркала проектов, дистрибутивов, ISO-образов и полезных файлов от pon4ikisdonut."
+      content="Зеркало pon4ikisdonut — сборник ссылок на проекты, дистрибутивы, ISO-образы и полезные файлы."
     />
     <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#0d1117" />
@@ -38,7 +38,7 @@
             <div class="identity-text">
               <div class="nickname">pon4ikisdonut</div>
               <div class="status-line">
-                <span class="status-pill">Mirrors · Зеркала и файлы</span>
+                <span class="status-pill">Зеркало · Сборник ссылок</span>
                 <a href="/wishlist/" class="status-pill status-pill--link" title="Список желаний">Wishlist</a>
               </div>
             </div>
@@ -66,20 +66,20 @@
 
         <div class="wishlist-top-bar animate-in">
           <div class="wishlist-top-info">
-            <div class="wishlist-top-title">Зеркала проектов, ISO и файлов</div>
+            <div class="wishlist-top-title">Зеркало — сборник ссылок</div>
             <div class="wishlist-top-sub">
-              Сборки Linux, образы систем, утилиты и файлы с альтернативными зеркалами для удобного скачивания.
+              Сборник ссылок на проекты, сборки, Linux-дистрибутивы, ISO-образы и полезные файлы.
             </div>
           </div>
           <a class="wishlist-contact-btn" href="https://t.me/pon4ikisdonut" target="_blank" rel="noopener">
             <img src="../tg.png" alt="" class="icon--contact" />
-            <span>Предложить зеркало</span>
+            <span>Предложить ссылку</span>
           </a>
         </div>
 
         <section class="section animate-in" id="mirrors">
           <div class="wishlist-section-header">
-            <h2 class="wishlist-section-title">Доступные зеркала</h2>
+            <h2 class="wishlist-section-title">Сборник ссылок</h2>
             <span class="status-pill" id="mirrors-count">Загрузка…</span>
           </div>
 
@@ -90,14 +90,14 @@
                 id="mirrors-search"
                 class="mirrors-search"
                 placeholder="Поиск по названию, тегу или описанию…"
-                aria-label="Поиск зеркал"
+                aria-label="Поиск по сборнику ссылок"
                 autocomplete="off"
               />
             </div>
           </div>
 
           <div class="wishlist-grid" id="mirrors-grid" aria-live="polite"></div>
-          <div class="mirrors-state" id="mirrors-state">Загрузка списка зеркал…</div>
+          <div class="mirrors-state" id="mirrors-state">Загрузка сборника ссылок…</div>
         </section>
 
         <footer class="site-footer animate-in" id="contacts">
@@ -105,7 +105,7 @@
             <div class="footer-left">
               <div class="footer-title">Contacts</div>
               <p class="section-text subtle">
-                Если ссылка устарела или нужно добавить новое зеркало — пишите в Telegram.
+                Если ссылка устарела или нужно добавить новую карточку — пишите в Telegram.
               </p>
             </div>
             <nav class="social-links">
@@ -208,7 +208,7 @@
             stateEl.hidden = false;
             stateEl.textContent = allMirrors.length
               ? "Ничего не найдено по вашему запросу."
-              : "Список зеркал пока пуст.";
+              : "В сборнике пока нет ссылок.";
             return;
           }
 
@@ -340,7 +340,7 @@
             if (countEl) countEl.textContent = "Ошибка";
             if (stateEl) {
               stateEl.hidden = false;
-              stateEl.textContent = "Не удалось загрузить список зеркал. Попробуйте обновить страницу позже.";
+              stateEl.textContent = "Не удалось загрузить сборник ссылок. Попробуйте обновить страницу позже.";
             }
           }
         }
